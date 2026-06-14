@@ -1,6 +1,4 @@
 ﻿# GibbsRecommender
-# GibbsRecommender 
-
 🎬
 A Movie Recommendation System built using **Restricted Boltzmann Machines (RBMs)** and **Gibbs Sampling** to learn latent user preferences and generate personalized movie recommendations.
 
